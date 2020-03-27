@@ -1,2 +1,2 @@
 Welcome to the Hotels Locations wiki!
-![](https://www.google.com/search?q=map+with+locations&rlz=1C1SQJL_ukUA842UA843&sxsrf=ALeKk01Ksk0N3mUXHF58DfRoDJOei1xixg:1585336052387&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiD2IGCrbvoAhVH-aQKHR4GDbwQ_AUoAXoECA0QAw&biw=1242&bih=597#imgrc=ANPTi9xc-eH35M&imgdii=rrPSX9L4QznsLM)
+![locations](https://www.google.com/search?q=map+with+locations&rlz=1C1SQJL_ukUA842UA843&sxsrf=ALeKk01Ksk0N3mUXHF58DfRoDJOei1xixg:1585336052387&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiD2IGCrbvoAhVH-aQKHR4GDbwQ_AUoAXoECA0QAw&biw=1242&bih=597#imgrc=ANPTi9xc-eH35M&imgdii=rrPSX9L4QznsLM)

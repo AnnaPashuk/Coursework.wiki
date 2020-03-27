@@ -1,6 +1,6 @@
 [introduction-to-data-visualization-in-python](https://towardsdatascience.com/introduction-to-data-visualization-in-python-89a54c97fbed)
 
-Я прочитала статтю _«Introduction to Data Visualization in Python»_ написану_ Gilbert Tanner_, який зацікавлений в сфері АІ та веде свій навчальний канал на YouTube. 
+Я прочитала статтю _«Introduction to Data Visualization in Python»_ написану _ Gilbert Tanner_, який зацікавлений в сфері АІ та веде свій навчальний канал на YouTube. 
 
 Ця стаття була мені цікава тим, що в ній розповідається про основні бібліотеки для візуалізації в  Python. В статті наведено приклади виклику методів для кожної бібліотеки та дано короткий опис того, чим вони відрізняються та які графіки та візуалізацію ми отримаємо в кінцевому результаті, використовуючи кожну з них.
 

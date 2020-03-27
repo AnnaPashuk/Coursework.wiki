@@ -52,9 +52,6 @@
 
 Саме тому мені сподобалась стаття-туторіал щодо використання Wikipedia y Python з наглядними прикладами використання методів.
 
-<?php import wikipedia ?>
-<?php print(wikipedia.search("Coronavirus"))?>
-
 
 
 ==«Introduction to Data Visualization in Python»==
